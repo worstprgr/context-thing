@@ -7,7 +7,7 @@ This issue appears when compiling with the X64 backend. The LLVM backend seems n
 Tested with following configurations:  
 
 #### System1
-- Jai: 0.2.029
+- Jai: 0.2.029, 0.2.030
 - Clang: 22.1.6
 - OS: Linux, Arch, Kernel 7.0.10
 
