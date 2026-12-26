@@ -4,18 +4,9 @@ When pushing context inside a #c_call callback function, it might cause a corrup
 execution of the callback.  
 This issue appears when compiling with the X64 backend. The LLVM backend seems not affected.  
 
-Tested with following configurations:  
-
-#### System1
-- Jai: 0.2.029, 0.2.030
-- Clang: 22.1.6
+Tested with:  
+- Jai: from 0.2.027, to 0.3.003
 - OS: Linux, Arch, Kernel 7.0.10
-
-#### System2
-- Jai: 0.2.027
-- Clang: 20.1.8
-- OS: Linux, Arch, Kernel 6.16.5
-
 
 # Code
 
